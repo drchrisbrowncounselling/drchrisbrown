@@ -140,3 +140,11 @@ footer { background: var(--ink); color: var(--white); padding: 25px 0; font-size
 .huddle-section {
   background: #e4efeb;
 }
+
+/* Distinguish My Approach and Contact from the other homepage sections */
+#approach.section {
+  background: #ffffff;
+}
+#contact.contact-section {
+  background: #edf1f3;
+}
