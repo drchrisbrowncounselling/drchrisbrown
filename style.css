@@ -83,3 +83,52 @@ footer { background: var(--ink); color: var(--white); padding: 25px 0; font-size
   font-size: 2.4rem;
   line-height: 1.2;
 }
+
+/* Huddle youth counselling section */
+.huddle-section {
+  padding: 64px 0;
+  background: #e8f0ee;
+}
+.huddle-box {
+  display: grid;
+  grid-template-columns: 1.4fr .6fr;
+  gap: 38px;
+  align-items: center;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: clamp(26px, 5vw, 52px);
+  box-shadow: 0 12px 35px rgba(36,55,70,.06);
+}
+.huddle-copy h2 {
+  margin: 10px 0 18px;
+}
+.huddle-copy p {
+  color: var(--muted);
+}
+.huddle-details {
+  background: var(--blue);
+  border-radius: 14px;
+  padding: 26px;
+}
+.huddle-details h3 {
+  margin-top: 0;
+}
+.huddle-details a,
+.huddle-more a {
+  color: var(--blue-dark);
+  font-weight: 700;
+}
+.huddle-small {
+  font-size: .92rem;
+  font-weight: 700;
+}
+.huddle-more {
+  margin-top: 18px;
+}
+@media (max-width: 850px) {
+  .huddle-box {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
