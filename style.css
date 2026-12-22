@@ -133,18 +133,19 @@ footer { background: var(--ink); color: var(--white); padding: 25px 0; font-size
   }
 }
 
-/* Clear visual distinction between About and Youth Counselling */
-#about.section {
-  background: #f5f0e8;
-}
+/* Five clearly distinct, coordinated backgrounds for the main sections */
 .huddle-section {
-  background: #e4efeb;
+  background: #dcebe5; /* soft sage */
 }
-
-/* Distinguish My Approach and Contact from the other homepage sections */
+#about.section {
+  background: #f6eee2; /* warm cream */
+}
+#services.section {
+  background: #e3edf5; /* pale blue */
+}
 #approach.section {
-  background: #ffffff;
+  background: #eee8f3; /* soft lavender */
 }
 #contact.contact-section {
-  background: #f1e7df;
+  background: #f4e2da; /* muted peach */
 }
