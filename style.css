@@ -132,3 +132,11 @@ footer { background: var(--ink); color: var(--white); padding: 25px 0; font-size
     gap: 24px;
   }
 }
+
+/* Clear visual distinction between About and Youth Counselling */
+#about.section {
+  background: #f5f0e8;
+}
+.huddle-section {
+  background: #e4efeb;
+}
